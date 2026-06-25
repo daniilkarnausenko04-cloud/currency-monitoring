@@ -148,5 +148,5 @@ const PORT = 3000;
 app.listen(PORT, () => {
     console.log(`\n Сервер запущен на порту ${PORT}`);
     console.log(`Курсы: http://localhost:${PORT}/api/v1/currency`);
-    console.log(`История: http://localhost:${PORT}/api/vi/history`);
+    console.log(`История: http://localhost:${PORT}/api/v1/history`);
 })
